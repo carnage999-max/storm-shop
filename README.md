@@ -21,7 +21,9 @@ npm start
 
 ![Logo](public/landing.PNG)
 
-1. Remove Subscripts and Scripts Buttons from header
-2. Instead, add `Create Account` and `Login Account` buttons
+**Status: Completed**
+
+1.  ~~Remove Subscripts and Scripts Buttons from header~~
+2.  ~~Instead, add `Create Account` and `Login Account` buttons~~
 
 In order to submit your test, create a github repository and push all your changes to this repository and share the repository link with your recruiter.
